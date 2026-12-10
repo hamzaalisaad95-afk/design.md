@@ -1,0 +1,74 @@
+{
+ "Alexandria-Regular": {
+  "asc": 0.968,
+  "desc": 0.251,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Alexandria-SemiBold": {
+  "asc": 0.968,
+  "desc": 0.251,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Alexandria-ExtraBold": {
+  "asc": 0.968,
+  "desc": 0.251,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Alexandria-Black": {
+  "asc": 0.968,
+  "desc": 0.251,
+  "gap": 0.0,
+  "typo": true
+ },
+ "IBMPlexSansArabic-Regular": {
+  "asc": 1.085,
+  "desc": 0.415,
+  "gap": 0.0,
+  "typo": true
+ },
+ "IBMPlexSansArabic-Medium": {
+  "asc": 1.085,
+  "desc": 0.415,
+  "gap": 0.0,
+  "typo": true
+ },
+ "IBMPlexSansArabic-Bold": {
+  "asc": 1.085,
+  "desc": 0.415,
+  "gap": 0.0,
+  "typo": true
+ },
+ "NotoKufiArabic-Black": {
+  "asc": 1.282,
+  "desc": 0.615,
+  "gap": 0.0,
+  "typo": true
+ },
+ "NotoNaskhArabic-Bold": {
+  "asc": 1.069,
+  "desc": 0.634,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Unbounded-Regular": {
+  "asc": 0.995,
+  "desc": 0.245,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Unbounded-Bold": {
+  "asc": 0.995,
+  "desc": 0.245,
+  "gap": 0.0,
+  "typo": true
+ },
+ "Unbounded-Black": {
+  "asc": 0.995,
+  "desc": 0.245,
+  "gap": 0.0,
+  "typo": true
+ }
+}
